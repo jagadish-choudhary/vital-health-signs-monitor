@@ -2,7 +2,7 @@
 
 ![Live Vital Signs Webflow Dashboard](assets/hero-dashboard.png)
 
-*Watch the [full video demonstration here]((https://youtu.be/CuVME00BkpQ)) · View the [live dashboard here](https://medical-vital-signs-monitor.webflow.io).*
+*Watch the [full video demonstration here](https://youtu.be/CuVME00BkpQ) · View the [live dashboard here](https://medical-vital-signs-monitor.webflow.io).*
 
 ## Overview
 
